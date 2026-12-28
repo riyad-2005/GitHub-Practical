@@ -1,0 +1,3 @@
+Hello! My name is Riya Deulkar.
+This is my first Git and GitHub practical.
+I am learning Git commands on Ubuntu Linux.
